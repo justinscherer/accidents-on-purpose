@@ -11,7 +11,7 @@ const EVOLVE = 0.000288;   // how fast the field changes shape, per ms
 const WHITE_START = 0.494; // noise value where a white square starts to appear (lower = more white)
 const WHITE_FULL = 0.594;  // noise value where it fills its whole cell
 
-const DARK = '#1e232a';    // the field's dark colour
+const DARK = '#0b1d36';    // the field's dark colour
 
 // statement text grows until the block fills the screen height, minus this margin top and bottom
 const FIT_MARGIN = 0.05;   // fraction of viewport height
