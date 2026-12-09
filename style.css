@@ -45,8 +45,8 @@ body {
    however much the viewport is wider than 900px (capped at 10vw), so as the screen
    narrows the title drifts back until it shares the body's left margin. */
 .statement h1 {
-  margin: 0 0 1em calc(clamp(0px, (100vw - 900px) * 0.1, 10vw) * -1);
-  font-size: 1.2em;         /* 20% larger than the body */
+  margin: 0 0 0.667em calc(clamp(0px, (100vw - 900px) * 0.1, 10vw) * -1); /* gap below = 1.2× body size */
+  font-size: 1.8em;         /* 80% larger than the body */
   font-weight: 700;
   line-height: 1.035;
   font-variation-settings: "SOFT" 0, "WONK" 1;
