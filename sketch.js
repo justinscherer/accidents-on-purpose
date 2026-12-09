@@ -25,8 +25,9 @@ function setup() {
   pixelDensity(1);
   layout();
   fitStatement();
-  // re-fit once fonts are in, in case the fallback measured differently
+  // re-fit once the web font is in, since the fallback measures differently
   document.fonts.ready.then(fitStatement);
+  document.fonts.addEventListener('loadingdone', fitStatement);
 }
 
 function windowResized() {

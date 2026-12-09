@@ -32,7 +32,7 @@ body {
   width: 66vw;
   margin: 0;
   color: #fff;
-  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-family: "Fraunces", Georgia, serif;
   font-size: 1.495vw;
   line-height: 1.4;
   text-align: left;
@@ -40,15 +40,22 @@ body {
   user-select: none;
 }
 
+/* Fraunces axes: SOFT 0-100 rounds the letterforms, WONK 1 turns on the wonky shapes */
+/* the title hangs off the body's left edge on wide screens. The overhang is 10% of
+   however much the viewport is wider than 900px (capped at 10vw), so as the screen
+   narrows the title drifts back until it shares the body's left margin. */
 .statement h1 {
-  margin: 0 0 1.2em;
-  font-size: 1em;
+  margin: 0 0 1em calc(clamp(0px, (100vw - 900px) * 0.1, 10vw) * -1);
+  font-size: 1.2em;         /* 20% larger than the body */
   font-weight: 700;
+  line-height: 1.035;
+  font-variation-settings: "SOFT" 0, "WONK" 1;
 }
 
 .statement p {
   margin: 0 0 1em;
-  line-height: 1.25;
+  line-height: 1.125;
+  font-variation-settings: "SOFT" 0, "WONK" 1;
 }
 
 .statement p:last-child {
