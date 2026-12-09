@@ -9,10 +9,7 @@ body {
   width: 100%;
   height: 100%;
   overflow: hidden;
-  background: #fff;
-  color: #000;
-  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
-  -webkit-tap-highlight-color: transparent;
+  background: #1e232a;
 }
 
 #stage {
@@ -22,35 +19,36 @@ body {
 
 #stage canvas {
   display: block;
-  touch-action: none;
 }
 
-/* white boxes with 12px padding; text stays 16px from the viewport edges.
-   sketch.js reads these boxes so the floating pixels flow around them. */
-.title {
+/* curatorial statement: centred block, 66% of the viewport wide, left aligned.
+   font-size here is a fallback: sketch.js sizes the text to fill the screen height */
+.statement {
   position: fixed;
-  top: 4px;
-  left: 4px;
-  padding: 12px;
-  background: #fff;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 66vw;
   margin: 0;
-  font-size: 16px;
-  font-weight: 700;
-  line-height: 1;
-  z-index: 1;
+  color: #fff;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 1.495vw;
+  line-height: 1.4;
+  text-align: left;
+  pointer-events: none;
   user-select: none;
 }
 
-.about {
-  position: fixed;
-  right: 4px;
-  bottom: 4px;
-  padding: 12px;
-  background: #fff;
-  font-size: 16px;
-  font-weight: 400;
-  line-height: 1;
-  color: #000;
-  text-decoration: underline;
-  z-index: 1;
+.statement h1 {
+  margin: 0 0 1.2em;
+  font-size: 1em;
+  font-weight: 700;
+}
+
+.statement p {
+  margin: 0 0 1em;
+}
+
+.statement p:last-child {
+  margin-bottom: 0;
 }
