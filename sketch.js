@@ -6,10 +6,10 @@ const CELL = 8;            // cell size (px)
 
 // noise ripple
 const NOISE_SCALE = 0.12;  // spatial frequency of the field (per cell)
-const DRIFT = 0.00012;     // sideways flow of the field, per ms
-const EVOLVE = 0.00006;    // how fast the field changes shape, per ms
-const WHITE_START = 0.48;  // noise value where a white square starts to appear (lower = more white)
-const WHITE_FULL = 0.58;   // noise value where it fills its whole cell
+const DRIFT = 0.000216;    // sideways flow of the field, per ms
+const EVOLVE = 0.000288;   // how fast the field changes shape, per ms
+const WHITE_START = 0.494; // noise value where a white square starts to appear (lower = more white)
+const WHITE_FULL = 0.594;  // noise value where it fills its whole cell
 
 const DARK = '#1e232a';    // the field's dark colour
 

@@ -47,6 +47,7 @@ body {
 
 .statement p {
   margin: 0 0 1em;
+  line-height: 1.25;
 }
 
 .statement p:last-child {
