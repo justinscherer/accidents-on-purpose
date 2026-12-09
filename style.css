@@ -48,7 +48,7 @@ body {
   margin: 0 0 0.667em calc(clamp(0px, (100vw - 900px) * 0.1, 10vw) * -1); /* gap below = 1.2× body size */
   font-size: 1.8em;         /* 80% larger than the body */
   font-weight: 700;
-  line-height: 1.035;
+  line-height: 0.9;
   font-variation-settings: "SOFT" 0, "WONK" 1;
 }
 
